@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Blog: Tecnologías WAN (PPP, xDSL, Frame Relay, ISDN, ATM)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Tecnologías WAN: PPP, xDSL, Frame Relay, ISDN, ATM</h1>
+    <p>Versión publicada - Contenido educativo. Autor: ChatGPT (generado automáticamente)</p>
+    <nav><a href="#ppp">PPP</a> | <a href="#xdsl">xDSL</a> | <a href="#frame">Frame Relay</a> | <a href="#isdn">ISDN</a> | <a href="#atm">ATM</a></nav>
+  </header>
+
+  <main>
+    <section id="intro">
+      <h2>Introducción</h2>
+      <p>Las tecnologías WAN (Wide Area Network) permiten conectar redes a larga distancia usando diferentes técnicas de transmisión y protocolos. En este blog se resumen características, funcionamiento, implementación, casos de uso y tecnologías relacionadas de: <strong>PPP, xDSL, Frame Relay, ISDN y ATM</strong>.</p>
+    </section>
+
+    <section id="ppp">
+      <h2>PPP (Point-to-Point Protocol)</h2>
+      <h3>Generalidades</h3>
+      <p>PPP es un protocolo de enlace de datos para transportar datagramas multi-protocolo sobre enlaces punto a punto. Define encapsulación, LCP y NCP para negociar parámetros de red. (RFC 1661).</p>
+      <h3>Función</h3>
+      <p>Establece y mantiene enlaces punto a punto, provee autenticación (PAP/CHAP), compresión y detección de errores. Variantes incluyen PPPoE/PPPoA.</p>
+      <h3>Implementación</h3>
+      <p>Se configura en routers y módems; los ISP suelen usar PPP para autenticar clientes.</p>
+      <h3>Casos de uso y multimedia</h3>
+      <p>Ver RFC 1661 y tutoriales en línea. <a href="https://datatracker.ietf.org/doc/html/rfc1661" target="_blank" rel="noopener">RFC 1661</a>.</p>
+    </section>
+
+    <section id="xdsl">
+      <h2>xDSL (ADSL, VDSL, SDSL...)</h2>
+      <h3>Generalidades</h3>
+      <p>xDSL agrupa tecnologías que transmiten datos sobre pares de cobre del bucle local. Incluye ADSL, VDSL, SDSL y otras variantes.</p>
+      <h3>Función</h3>
+      <p>Divide la banda del par telefónico en canales (voz + datos) usando técnicas como DMT/OFDM; ADSL favorece downstream y VDSL ofrece mayores velocidades a cortas distancias.</p>
+      <h3>Implementación</h3>
+      <p>Se requiere DSLAM en la central y un módem/router DSL en el cliente; se usan filtros/splitters.</p>
+      <h3>Casos de uso y multimedia</h3>
+      <p>Ideal para acceso residencial y pequeñas empresas. Videos comparativos y diagramas disponibles en YouTube y sitios técnicos.</p>
+    </section>
+
+    <section id="frame">
+      <h2>Frame Relay</h2>
+      <h3>Generalidades</h3>
+      <p>Frame Relay es una tecnología de conmutación de tramas para WAN que utiliza circuitos virtuales (DLCIs) para interconectar redes.</p>
+      <h3>Función</h3>
+      <p>Transporte eficiente 'best-effort' con asignación dinámica de ancho de banda; prioriza velocidad sobre corrección de errores a nivel de enlace.</p>
+      <h3>Implementación</h3>
+      <p>Se implementa en routers compatibles y en la infraestructura del proveedor mediante PVCs/SVCs y parámetros de CIR/BC/EIR.</p>
+      <h3>Casos de uso y multimedia</h3>
+      <p>Conexión de sucursales y enlaces empresariales. Hay tutoriales de configuración en Packet Tracer y documentación de fabricantes.</p>
+    </section>
+
+    <section id="isdn">
+      <h2>ISDN (Integrated Services Digital Network)</h2>
+      <h3>Generalidades</h3>
+      <p>ISDN es un conjunto de estándares para transmitir voz, video y datos sobre líneas digitales. Ofrece canales B y D en configuraciones BRI/PRI.</p>
+      <h3>Función</h3>
+      <p>Permite múltiples servicios digitales simultáneos sobre la misma línea física; se usó en videoconferencia y transmisión.</p>
+      <h3>Implementación</h3>
+      <p>BRI (2B+D) para accesos pequeños; PRI (23B+D o 30B+D) para centrales y empresas.</p>
+      <h3>Casos de uso y multimedia</h3>
+      <p>Backups de voz y enlaces de transmisión; hoy muchas aplicaciones migraron a VoIP/SIP.</p>
+    </section>
+
+    <section id="atm">
+      <h2>ATM (Asynchronous Transfer Mode)</h2>
+      <h3>Generalidades</h3>
+      <p>ATM utiliza celdas de tamaño fijo (53 bytes) para transportar voz, video y datos con control de QoS, usando VPI/VCI para identificar circuitos virtuales.</p>
+      <h3>Función</h3>
+      <p>Conmutación celular orientada a conexión, diseñada para multimedia con requisitos de latencia.</p>
+      <h3>Implementación</h3>
+      <p>Requiere switches ATM, AAL para adaptación de tráfico y suele operar sobre SONET/SDH en núcleos de red.</p>
+      <h3>Casos de uso y multimedia</h3>
+      <p>Backbones operatorios y transporte de voz/video; hoy mayormente reemplazada por Ethernet/IP de alta velocidad.</p>
+    </section>
+
+    <section id="conclusion">
+      <h2>Conclusión</h2>
+      <p>Estas tecnologías representan distintos periodos y necesidades de la evolución de WAN: PPP y xDSL siguen presentes; Frame Relay e ISDN han sido migradas o están en desuso; ATM ofreció QoS pero fue desplazada por Ethernet/IP.</p>
+    </section>
+
+    <section id="references">
+      <h2>Referencias</h2>
+      <ul>
+        <li><a href="https://datatracker.ietf.org/doc/html/rfc1661" target="_blank" rel="noopener">RFC 1661 — PPP</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Point-to-Point_Protocol" target="_blank" rel="noopener">PPP — Wikipedia</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Asynchronous_Transfer_Mode" target="_blank" rel="noopener">ATM — Wikipedia</a></li>
+        <li><a href="https://www.geeksforgeeks.org/computer-networks/how-does-frame-relay-work/" target="_blank" rel="noopener">Frame Relay — GeeksforGeeks</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Generado automáticamente. Puedes descargar el PDF completo desde el paquete proporcionado.</p>
+  </footer>
+</body>
+</html>
